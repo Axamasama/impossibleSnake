@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+#gameCanvas {
+  background: #222;
+  border: 2px solid #0f0;
+  display: none;
+}
+
+#start-screen {
+  position: absolute;
+  top: 40%;
+  text-align: center;
+  font-size: 2em;
+  width: 100%;
+}
