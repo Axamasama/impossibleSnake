@@ -1,3 +1,8 @@
+document.getElementById('start-screen').addEventListener('click', function() {
+    document.getElementById('start-screen').style.display = 'none';
+    // Здесь вызовите функцию запуска игры, например:
+    startGame(); // Если функция называется иначе, укажите ваше название
+});
 const canvas = document.getElementById("gameCanvas");
 const ctx = canvas.getContext("2d");
 
@@ -170,3 +175,4 @@ canvas.addEventListener("touchmove", e => {
   startX = e.touches[0].clientX;
   startY = e.touches[0].clientY;
 });
+
